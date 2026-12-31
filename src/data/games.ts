@@ -25,7 +25,7 @@ export const gamesData: GameItem[] = [
     "cover": "/assets/games/experience/experience-23.webp",
     "playtime": "2348 小时",
     "status": "completed",
-    "rating": 9.8,
+    "rating": 9.6,
     "tags": [
       "硬核／狩猎动作／ARPG"
     ],
@@ -115,6 +115,7 @@ export const gamesData: GameItem[] = [
   },
   {
     "id": "monster-hunter-gu",
+    "nintendoTitleId": "0100770008dd8000",
     "name": "怪物猎人GU",
     "developer": "",
     "category": "action",
@@ -210,13 +211,14 @@ export const gamesData: GameItem[] = [
   },
   {
     "id": "experience-42",
+    "nintendoTitleId": "01006f8002326000",
     "name": "集合啦！动物森友会",
     "developer": "",
     "category": "simulation",
     "cover": "/assets/games/experience/experience-42.webp",
     "playtime": "170 小时",
     "status": "completed",
-    "rating": 9.8,
+    "rating": 9.7,
     "tags": [
       "策略／模拟／经营／沙盒"
     ],
@@ -226,17 +228,35 @@ export const gamesData: GameItem[] = [
   },
   {
     "id": "zelda-botw",
+    "nintendoTitleId": "01007ef00011e000",
     "name": "塞尔达传说：旷野之息",
     "developer": "",
     "category": "rpg",
     "cover": "/assets/games/experience/zelda-botw.webp",
     "playtime": "150 小时",
+    "status": "completed",
+    "rating": 9.9,
     "tags": [
       "角色扮演／MMORPG"
     ],
-    "description": "累计游玩150 小时。",
+    "description": "玩过的最好的开放世界游戏，看到想要互动的地方下意识的去互动，制作组总能回应玩家的期待",
     "link": "https://www.nintendo.com/games/detail/the-legend-of-zelda-breath-of-the-wild-switch/",
     "hours": 150
+  },
+  {
+    "id": "zelda-ocarina-of-time-remake",
+    "name": "塞尔达传说：时之笛 重制版",
+    "developer": "",
+    "category": "rpg",
+    "cover": "/assets/games/experience/zelda-ocarina-3d.webp",
+    "playtime": "30 小时",
+    "status": "completed",
+    "rating": 10,
+    "tags": [
+      "角色扮演／MMORPG"
+    ],
+    "description": "个人心中的满分好作品。相见恨晚的好游戏，能从平时玩的许多作品中看到他的影子。完全看不出来是30年前的游戏",
+    "hours": 30
   },
   {
     "id": "experience-43",
@@ -245,10 +265,12 @@ export const gamesData: GameItem[] = [
     "category": "simulation",
     "cover": "/assets/games/experience/experience-43.webp",
     "playtime": "146.0 小时",
+    "status": "completed",
+    "rating": 10,
     "tags": [
       "策略／模拟／经营／沙盒"
     ],
-    "description": "累计游玩146.0 小时。",
+    "description": "真正的老少咸宜的游戏，我从来没有见到爸妈玩游戏那么开心过，无论是游戏设计还是美术打磨的非常细致",
     "link": "https://store.steampowered.com/app/3590/",
     "hours": 146.0
   },
@@ -259,10 +281,12 @@ export const gamesData: GameItem[] = [
     "category": "simulation",
     "cover": "/assets/games/experience/experience-56.webp",
     "playtime": "100+ 小时",
+    "status": "completed",
+    "rating": 9.0,
     "tags": [
       "策略／模拟／经营／沙盒"
     ],
-    "description": "累计游玩100+ 小时。",
+    "description": "游戏角色语音印象很深，有一关可以回到过去看恐龙给我震惊了。小时候的时间杀游戏",
     "link": "https://store.steampowered.com/app/2229850/"
   },
   {
@@ -272,10 +296,12 @@ export const gamesData: GameItem[] = [
     "category": "action",
     "cover": "/assets/games/experience/dark-souls-1.webp",
     "playtime": "97.4 小时",
+    "status": "completed",
+    "rating": 9.7,
     "tags": [
       "硬核／狩猎动作／ARPG"
     ],
-    "description": "累计游玩97.4 小时。",
+    "description": "365里路，地图设计满分，兜兜转转又回到了火鸡场",
     "link": "https://store.steampowered.com/app/570940/",
     "hours": 97.4
   },
@@ -286,10 +312,12 @@ export const gamesData: GameItem[] = [
     "category": "rpg",
     "cover": "/assets/games/experience/experience-35.webp",
     "playtime": "95.9 小时",
+    "status": "completed",
+    "rating": 8.8,
     "tags": [
       "角色扮演／MMORPG"
     ],
-    "description": "系列累计游玩95.9 小时。",
+    "description": "0最好玩，很有时代特色，角色塑造很不错，最喜欢里面的卡拉OK",
     "link": "https://store.steampowered.com/app/638970/",
     "hours": 95.9
   },
@@ -299,11 +327,13 @@ export const gamesData: GameItem[] = [
     "developer": "",
     "category": "action",
     "cover": "/assets/games/experience/experience-28.webp",
-    "playtime": "90.1 小时",
+    "playtime": "160 小时",
+    "status": "completed",
+    "rating": 8.0,
     "tags": [
       "硬核／狩猎动作／ARPG"
     ],
-    "description": "累计游玩90.1 小时。",
+    "description": "喜欢异世界小队探索题材，最吸引我的是角色的互动比较细腻，可惜地图内容设计又大又空。DLC的刷子内容稍微缓解了这一点",
     "link": "https://store.steampowered.com/app/2054970/",
     "hours": 90.1
   },
@@ -314,10 +344,12 @@ export const gamesData: GameItem[] = [
     "category": "party",
     "cover": "/assets/games/experience/experience-67.webp",
     "playtime": "89.6 小时",
+    "status": "completed",
+    "rating": 8.0,
     "tags": [
       "多人合作／派对"
     ],
-    "description": "累计游玩89.6 小时。",
+    "description": "和朋友友人场比较欢乐，其他就是纯商业内容，没有什么喜欢的",
     "link": "https://store.steampowered.com/app/1329410/",
     "hours": 89.6
   },
@@ -328,10 +360,12 @@ export const gamesData: GameItem[] = [
     "category": "action",
     "cover": "/assets/games/experience/dark-souls-2.webp",
     "playtime": "87.6 小时",
+    "status": "completed",
+    "rating": 9.3,
     "tags": [
       "硬核／狩猎动作／ARPG"
     ],
-    "description": "累计游玩87.6 小时。",
+    "description": "最RPG的一作，可以尝试各种玩法流派。很喜欢这一作的添火机制",
     "link": "https://store.steampowered.com/app/236430/",
     "hours": 87.6
   },
@@ -342,10 +376,12 @@ export const gamesData: GameItem[] = [
     "category": "action",
     "cover": "/assets/games/experience/experience-30.webp",
     "playtime": "72.5 小时",
+    "status": "completed",
+    "rating": 9.3,
     "tags": [
       "硬核／狩猎动作／ARPG"
     ],
-    "description": "累计游玩72.5 小时。",
+    "description": "战斗爽，演出好看，很喜欢里面电子炮射沙虫的一段",
     "link": "https://store.steampowered.com/app/1888160/",
     "hours": 72.5
   },
@@ -356,24 +392,29 @@ export const gamesData: GameItem[] = [
     "category": "platformer",
     "cover": "/assets/games/experience/experience-59.webp",
     "playtime": "62.4 小时",
+    "status": "completed",
+    "rating": 9.8,
     "tags": [
       "横版平台／银河恶魔城"
     ],
-    "description": "累计游玩62.4 小时。",
+    "description": "最爱的恶魔城作品，地图设计和角色设计融合的很好",
     "link": "https://store.steampowered.com/app/851100/",
     "hours": 62.4
   },
   {
     "id": "zelda-totk",
+    "nintendoTitleId": "0100f2c0115b6000",
     "name": "塞尔达传说：王国之泪",
     "developer": "",
     "category": "rpg",
-    "cover": "https://images.launchbox-app.com/20c45766-0bc0-410d-ab7c-58b6a4855f75.png",
+    "cover": "/assets/games/experience/zelda-totk.webp",
     "playtime": "60 小时",
+    "status": "completed",
+    "rating": 9.5,
     "tags": [
       "角色扮演／MMORPG"
     ],
-    "description": "累计游玩60 小时。",
+    "description": "延续了上一作的优秀玩法，神庙设计以及角色塑造略逊上一作。天空和地下部分探索欲望大打折扣了",
     "link": "https://www.nintendo.com/games/detail/the-legend-of-zelda-tears-of-the-kingdom-switch/",
     "hours": 60
   },
@@ -384,10 +425,12 @@ export const gamesData: GameItem[] = [
     "category": "roguelike",
     "cover": "/assets/games/experience/experience-58.webp",
     "playtime": "54.5 小时",
+    "status": "completed",
+    "rating": 9.3,
     "tags": [
       "Roguelike／卡牌构筑"
     ],
-    "description": "累计游玩54.5 小时。",
+    "description": "游戏视觉效果很有冲击力，把传统玩法融合肉鸽很有趣，但是在高难挑战中限制较多",
     "link": "https://store.steampowered.com/app/2379780/",
     "hours": 54.5
   },
@@ -398,10 +441,12 @@ export const gamesData: GameItem[] = [
     "category": "simulation",
     "cover": "/assets/games/experience/experience-49.webp",
     "playtime": "50+ 小时",
+    "status": "completed",
+    "rating": 8.5,
     "tags": [
       "策略／模拟／经营／沙盒"
     ],
-    "description": "累计游玩50+ 小时。",
+    "description": "硬核异世界生存，小时候玩不明白一不注意就容易暴毙，删档挫败感还是有点强了",
     "link": "https://store.steampowered.com/app/219740/"
   },
   {
@@ -411,10 +456,12 @@ export const gamesData: GameItem[] = [
     "category": "casual",
     "cover": "/assets/games/experience/experience-78.webp",
     "playtime": "50+ 小时",
+    "status": "completed",
+    "rating": 8.5,
     "tags": [
       "休闲益智／音游／STG"
     ],
-    "description": "系列累计游玩50+ 小时。",
+    "description": "通关过永夜抄和风神录。音乐无敌，手残只能最多打normal难度",
     "link": "https://store.steampowered.com/app/1100140/"
   },
   {
@@ -424,10 +471,12 @@ export const gamesData: GameItem[] = [
     "category": "rpg",
     "cover": "/assets/games/experience/experience-33.webp",
     "playtime": "50 小时",
+    "status": "completed",
+    "rating": 8.5,
     "tags": [
       "角色扮演／MMORPG"
     ],
-    "description": "累计游玩50 小时。",
+    "description": "3ds入坑后第一作，弥补了小时候没玩过宝可梦的遗憾，mega进化很帅",
     "link": "https://www.pokemon.com/",
     "hours": 50
   },
@@ -438,10 +487,12 @@ export const gamesData: GameItem[] = [
     "category": "platformer",
     "cover": "/assets/games/experience/experience-61.webp",
     "playtime": "44.3 小时",
+    "status": "completed",
+    "rating": 8.7,
     "tags": [
       "横版平台／银河恶魔城"
     ],
-    "description": "累计游玩44.3 小时。",
+    "description": "战斗爽快，打击感做的很好",
     "link": "https://store.steampowered.com/app/588650/",
     "hours": 44.3
   },
@@ -452,10 +503,12 @@ export const gamesData: GameItem[] = [
     "category": "platformer",
     "cover": "/assets/games/experience/experience-60.webp",
     "playtime": "36.5 小时",
+    "status": "completed",
+    "rating": 9.2,
     "tags": [
       "横版平台／银河恶魔城"
     ],
-    "description": "累计游玩36.5 小时。",
+    "description": "非常喜欢美术的赛璐璐手绘风格，手残，通关了之后再也不想玩了",
     "link": "https://store.steampowered.com/app/268910/",
     "hours": 36.5
   },
@@ -466,10 +519,12 @@ export const gamesData: GameItem[] = [
     "category": "simulation",
     "cover": "/assets/games/experience/experience-44.webp",
     "playtime": "35.8 小时",
+    "status": "completed",
+    "rating": 9,
     "tags": [
       "策略／模拟／经营／沙盒"
     ],
-    "description": "累计游玩35.8 小时。",
+    "description": "适合喜欢趴在鱼缸前面看鱼游来游去的人，内容全靠玩家补充，会整活就很好玩，反之就不太好玩",
     "link": "https://www.nintendo.co.jp/3ds/ec6j/",
     "hours": 35.8
   },
@@ -480,10 +535,12 @@ export const gamesData: GameItem[] = [
     "category": "simulation",
     "cover": "/assets/games/experience/experience-45.webp",
     "playtime": "35.4 小时",
+    "status": "completed",
+    "rating": 9.2,
     "tags": [
       "策略／模拟／经营／沙盒"
     ],
-    "description": "累计游玩35.4 小时。",
+    "description": "人民充满希望，",
     "link": "https://store.steampowered.com/app/323190/",
     "hours": 35.4
   },
@@ -494,10 +551,12 @@ export const gamesData: GameItem[] = [
     "category": "rpg",
     "cover": "/assets/games/experience/experience-36.webp",
     "playtime": "35 小时",
+    "status": "completed",
+    "rating": 9.2,
     "tags": [
       "角色扮演／MMORPG"
     ],
-    "description": "系列累计游玩35 小时。",
+    "description": "喜欢动态难度设计，就是一个人不太敢玩",
     "link": "https://store.steampowered.com/app/2050650/",
     "hours": 35.0
   },
@@ -511,7 +570,7 @@ export const gamesData: GameItem[] = [
     "tags": [
       "策略／模拟／经营／沙盒"
     ],
-    "description": "累计游玩34.5 小时。",
+    "description": "小时候很爱玩 但是很费鼠标 鱼缸里面出怪物有点童年阴影了",
     "link": "https://store.steampowered.com/app/3320/",
     "hours": 34.5
   },
@@ -525,7 +584,7 @@ export const gamesData: GameItem[] = [
     "tags": [
       "策略／模拟／经营／沙盒"
     ],
-    "description": "系列累计游玩30 小时。",
+    "description": "不太适合低精力人群",
     "link": "https://store.steampowered.com/app/1142710/",
     "hours": 30.0
   },
@@ -615,6 +674,7 @@ export const gamesData: GameItem[] = [
   },
   {
     "id": "experience-50",
+    "nintendoTitleId": "010054b01ad92000",
     "name": "圣兽之王",
     "developer": "",
     "category": "simulation",
@@ -895,6 +955,7 @@ export const gamesData: GameItem[] = [
   },
   {
     "id": "pokemon-brilliant-diamond",
+    "nintendoTitleId": "0100000011d90000",
     "name": "宝可梦钻石重制版",
     "developer": "",
     "category": "rpg",
@@ -909,6 +970,7 @@ export const gamesData: GameItem[] = [
   },
   {
     "id": "pokemon-shield",
+    "nintendoTitleId": "01008db008c2c000",
     "name": "宝可梦盾",
     "developer": "",
     "category": "rpg",
@@ -951,6 +1013,7 @@ export const gamesData: GameItem[] = [
   },
   {
     "id": "pokemon-violet",
+    "nintendoTitleId": "01008f6008c5e000",
     "name": "宝可梦紫",
     "developer": "",
     "category": "rpg",

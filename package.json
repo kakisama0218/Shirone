@@ -24,6 +24,8 @@
 		"tailwindcss-4"
 	],
 	"scripts": {
+		"sync:nintendo": "node --env-file-if-exists=.env scripts/nintendo.mjs",
+		"sync:steam": "node --env-file-if-exists=.env scripts/steam.mjs",
 		"dev": "node scripts/content/sync.mjs && astro dev",
 		"start": "node scripts/content/sync.mjs && astro dev",
 		"check": "astro check",

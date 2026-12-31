@@ -133,6 +133,13 @@ const ratingLabel = $derived(
 			{/if}
 		</div>
 
+		{#if game.nintendoActivity}
+			<small>{game.nintendoActivity}</small>
+		{/if}
+		{#if game.steamActivity}
+			<small>{game.steamActivity}</small>
+		{/if}
+
 		{#if game.tags && game.tags.length > 0}
 			<div class="game-card__tags">
 				{#each game.tags as tag}

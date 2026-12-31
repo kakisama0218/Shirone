@@ -1,5 +1,8 @@
 ---
 /** 游戏页：配置层规则在构建期结合数据层传入交互岛，路由负责开关与编排。 */
+import stats from "@/data/steam.json";
+import { withNintendo } from "@/utils/nintendo.ts";
+import { withSteam } from "@/utils/steam.ts";
 import GamesSection from "@components/organisms/GamesSection.svelte";
 import I18nKey from "@i18n/i18nKey";
 import MainGridLayout from "@layouts/MainGridLayout.astro";
@@ -22,7 +25,7 @@ const pageDescription = resolveI18nText(
 // /public 绝对路径与远程 URL——Svelte 卡片直接拿到可用 URL。
 const items = await Promise.all(
 	resolveGamesData(gamesConfig).map(async (game) => ({
-		...game,
+		...withNintendo(withSteam(game, stats)),
 		cover: game.cover ? await resolveAsset(game.cover) : undefined,
 	})),
 );

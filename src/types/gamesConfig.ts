@@ -48,6 +48,10 @@ export interface GameItem {
 	hours?: number;
 	/** 保留原始游玩时长，例如“约三年”或“200+ 小时”。 */
 	playtime?: string;
+	steamAppId?: number | false;
+	nintendoTitleId?: string;
+	nintendoActivity?: string;
+	steamActivity?: string;
 	/** 平台（如 PC / PlayStation / Switch / Mobile）。 */
 	platform?: string;
 	/** 发行年份（自由格式，如 "2024"）。 */
